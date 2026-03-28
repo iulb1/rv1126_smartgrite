@@ -1,0 +1,210 @@
+卷序列号为 2207-207A
+D:.
+│  20211710-杨文杰-智能电网移动通信开发成果.rar
+│  2425-I 智能电网移动通信应用开发实践-任务书.doc
+│  2425-I 智能电网移动通信应用开发实践-课题总体介绍.pdf
+│  2425-I 智能电网移动通信应用开发实践-课题总体介绍.ppt
+│  CH341SER.EXE
+│  DLT645—1997 多功能电能表通信规约.pdf
+│  DLT645—2007-多功能电能表通信协议.pdf
+│  UDPS.exe
+│  UDPSClient.exe
+│  三相导轨式小电表说明书.pdf
+│  三相费控智能电能表.pdf
+│  下载.png
+│  单相2P导轨电表说明书202307.pdf
+│
+├─04、软件
+│  └─04、软件
+│      │  cmake-3.16.0-Linux-x86_64.tar.gz
+│      │  DriverAssitant_v5.0.zip
+│      │  FileZilla_3.60.1_win64-setup.exe
+│      │  RKDevTool_Release_v2.81.zip
+│      │  vlc-3.0.18-win64.exe
+│      │
+│      ├─CH340驱动(USB串口驱动)_XP_WIN7共用
+│      │  │  readme.txt
+│      │  │  SETUP.EXE
+│      │  │
+│      │  └─安装失败解决办法
+│      │      │  readme.txt
+│      │      │
+│      │      ├─Win7(XP共用)-32
+│      │      │      serenum.sys
+│      │      │      serial.sys
+│      │      │
+│      │      ├─Win7-64
+│      │      │      serenum.sys
+│      │      │      serial.sys
+│      │      │
+│      │      └─WIN8-64
+│      │              serenum.sys
+│      │              serial.sys
+│      │
+│      ├─DriverAssitant_v5.0
+│      │  │  config.ini
+│      │  │  DriverInstall.exe
+│      │  │  Readme.txt
+│      │  │
+│      │  ├─ADBDriver
+│      │  │  │  androidwinusb86.cat
+│      │  │  │  androidwinusba64.cat
+│      │  │  │  android_winusb.inf
+│      │  │  │
+│      │  │  ├─amd64
+│      │  │  │      NOTICE.txt
+│      │  │  │      WdfCoInstaller01009.dll
+│      │  │  │      winusbcoinstaller2.dll
+│      │  │  │      WUDFUpdate_01009.dll
+│      │  │  │
+│      │  │  └─i386
+│      │  │          NOTICE.txt
+│      │  │          WdfCoInstaller01009.dll
+│      │  │          winusbcoinstaller2.dll
+│      │  │          WUDFUpdate_01009.dll
+│      │  │
+│      │  ├─bin
+│      │  │  ├─x64
+│      │  │  │      DIFxAPI.dll
+│      │  │  │      RKDrvPreinst_x64.exe
+│      │  │  │
+│      │  │  └─x86
+│      │  │          DIFxAPI.dll
+│      │  │          RKDrvPreinst_x86.exe
+│      │  │
+│      │  ├─Driver
+│      │  │  ├─x64
+│      │  │  │  ├─win10
+│      │  │  │  │      rockusb.cat
+│      │  │  │  │      rockusb.inf
+│      │  │  │  │      rockusb.sys
+│      │  │  │  │
+│      │  │  │  ├─win7
+│      │  │  │  │      rockusb.cat
+│      │  │  │  │      rockusb.inf
+│      │  │  │  │      rockusb.sys
+│      │  │  │  │
+│      │  │  │  ├─win8
+│      │  │  │  │      rockusb.cat
+│      │  │  │  │      rockusb.inf
+│      │  │  │  │      rockusb.sys
+│      │  │  │  │
+│      │  │  │  └─win81
+│      │  │  │          rockusb.cat
+│      │  │  │          rockusb.inf
+│      │  │  │          rockusb.sys
+│      │  │  │
+│      │  │  └─x86
+│      │  │      ├─win10
+│      │  │      │      rockusb.cat
+│      │  │      │      rockusb.inf
+│      │  │      │      rockusb.sys
+│      │  │      │
+│      │  │      ├─win7
+│      │  │      │      rockusb.cat
+│      │  │      │      rockusb.inf
+│      │  │      │      rockusb.sys
+│      │  │      │
+│      │  │      ├─win8
+│      │  │      │      rockusb.cat
+│      │  │      │      rockusb.inf
+│      │  │      │      rockusb.sys
+│      │  │      │
+│      │  │      ├─win81
+│      │  │      │      rockusb.cat
+│      │  │      │      rockusb.inf
+│      │  │      │      rockusb.sys
+│      │  │      │
+│      │  │      └─xp
+│      │  │              DriverCoInstaller.dll
+│      │  │              rockusb.cat
+│      │  │              rockusb.inf
+│      │  │              rockusb.sys
+│      │  │
+│      │  └─Log
+│      │          Log2024-09-23.txt
+│      │
+│      └─MobaXterm_Installer_v12.3
+│              MobaXterm_installer.dat
+│              MobaXterm_installer_12.3.msi
+│
+├─1. vspd-虚拟串口
+│  └─VSPD
+│      │  snd.nfo
+│      │  vspd.exe
+│      │
+│      └─Cracked
+│              vspdconfig.exe
+│              vspdctl.dll
+│              说明.txt
+│
+├─20201697黄刘智能电网(4)(1)
+│  └─20201697黄刘智能电网
+│      │  智能电网实践.docx
+│      │
+│      └─cx
+│              Project1 - 副本.exe
+│              Project1.bpr
+│              Project1.cpp
+│              Project1.obj
+│              Project1.res
+│              Project1.tds
+│              Project1.~bpr
+│              Unit1.cpp
+│              Unit1.ddp
+│              Unit1.dfm
+│              Unit1.h
+│              Unit1.obj
+│              Unit1.~cpp
+│              Unit1.~ddp
+│              Unit1.~dfm
+│              Unit1.~h
+│
+├─20211710-杨文杰-智能电网英东通信应用开发报告
+│      20211710杨文杰.doc
+│      mainnwe.exe
+│      UDPSc.c
+│
+├─meter_v2.7.1
+│  │  645MeterV2.7.1.exe
+│  │  645MeterV2.7.1.INI
+│  │  使用说明.doc
+│  │  抄读表号.txt
+│  │  路由测试.xls
+│  │  通信报文20241010111519.log
+│  │  通信记录20241010111519.log
+│  │
+│  └─ocx
+│          645MeterV2.7.1.INI
+│          MSCOMM.SRG
+│          MSCOMM32.DEP
+│          MSCOMM32.OCX
+│          mscomm32.reg
+│          人工手动注册ActiveX控件.txt
+│
+├─python上位机
+│  │  shangweiji.py
+│  │
+│  └─.idea
+│      │  .gitignore
+│      │  misc.xml
+│      │  modules.xml
+│      │  python上位机.iml
+│      │  workspace.xml
+│      │
+│      └─inspectionProfiles
+│              profiles_settings.xml
+│
+└─实验指导书
+        【正点原子】ATK-DLRV1126 AI例程测试指南V1.2 (开篇).pdf
+        【正点原子】ATK-DLRV1126 系统开发手册V1.6.pdf
+        【正点原子】ATK-DLRV1126嵌入式Linux C应用编程指南V1.0.pdf
+        【正点原子】ATK-DLRV1126嵌入式Linux驱动开发指南V1.2.pdf
+        【正点原子】ATK-DLRV1126嵌入式Qt开发指南V1.1.pdf
+        实验1-创新实践平台实验箱认知与测试 OK.pdf
+        实验2-RV1126开发环境配置 OK.pdf
+        实验3-自定义UDP服务器通信协议 OK.pdf
+        实验4-电表规约DLT645及测试 OK.pdf
+        实验5-电表ModBus协议及板上串口测试 OK.pdf
+        实验6-电表抄收下位机程序设计 OK.pdf
+        实验7-基于5G的电表抄收.pdf

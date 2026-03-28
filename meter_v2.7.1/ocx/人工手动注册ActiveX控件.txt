@@ -1,0 +1,16 @@
+　　第一步：将Mscomm.srg, Mscomm32.ocx,Mscomm32.dep三个文件复制到系统文件夹中。要注意的是，MSComm控件是要授权的，所以必须将其使用“执照”Licence 在注册表中登记注册，下一步就是注册方法。至于为什么要这样做，可以看看下面的网页：http://support.microsoft.com/support/kb/articles/q151/7/71.asp
+
+　　
+
+　　第二步：用Windows下的注册工具regsvr32注册该OCX控件，点击“开始”->"运行"，再在中填入（假设操作安装在C盘，WIN2000）：
+
+      Regsvr32  C:winntsystem32Mscomm32.ocx
+
+　
+
+   　第三步：在注册表中手工新建一个主键项：先在点击“开始”->"运行"，再在中填入regedit命令打开注册表，找到HKEY_CLASSES_ROOTLicenses，在其中添加主键
+4250E830-6AC2-11cf-8ADB-00AA00C00905　并将内容设置为：
+
+　　　　　　　kjljvjjjoquqmjjjvpqqkqmqykypoqjquoun
+
+　　　（注：这项内容也可以用记事本程序打开Mscomm.srg文件看到）

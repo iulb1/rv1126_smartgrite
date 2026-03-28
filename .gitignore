@@ -1,0 +1,54 @@
+# 可执行文件
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 压缩文件
+*.rar
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# 二进制文件和编译产物
+*.obj
+*.o
+*.res
+*.tds
+*.ddp
+*.lib
+*.a
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# 编译器临时文件
+*~
+*.~cpp
+*.~h
+*.~dfm
+*.~bpr
+*.~ddp
+
+# IDE 配置文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 其他临时文件
+*.log
+*.tmp
+*.bak
+*.cache
