@@ -52,3 +52,15 @@ desktop.ini
 *.tmp
 *.bak
 *.cache
+
+# Binary installers, drivers, and other non-upload artifacts
+*.msi
+*.ocx
+*.dep
+*.srg
+*.reg
+*.sys
+*.cat
+*.inf
+*.nfo
+*.dat
